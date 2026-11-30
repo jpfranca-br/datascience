@@ -4,6 +4,13 @@ This study was conducted as part of the *Data Science for Digital Transformation
 
 **Note:** This repository served solely as a learning exercise and was not submitted as an official project to the professor.
 
+## TL;DR
+
+- **What it is:** a learning exercise from PUC-Rio's Data Science course. It cleans and analyzes Rio de Janeiro subway ridership, population and GDP data, and tries to forecast them with a neural network.
+- **Install:** Python 3.11, then `pip install pandas matplotlib scikit-learn seaborn tensorflow`
+- **Run:** `python main.py`. Adjust plots, prediction and saving in `config.py`.
+- **Output:** charts and predictions in `images/` (when `SAVE` is on in `config.py`).
+
 ---
 
 ## Study Overview
